@@ -1,0 +1,12 @@
+{
+  "name": "cybersyn-smart-combinator",
+  "version": "1.0.9",
+  "title": "Cybersyn Smart Combinator",
+  "author": "Ramon",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0",
+    "cybersyn"
+  ],
+  "description": "Optimized companion combinator for Project Cybersyn with Kayo 4-direction sprite, shadow, native activity LEDs, custom remnants, red/green antenna wire points, 3x3 yellow detection box, streamlined GUI, round-robin UPS-friendly scheduler, automatic station mode/wagon/cargo/wire-color detection, auto-wiring, stop renaming, train limits, cargo train painting, and dirty train alert & depot lock."
+}
